@@ -1,0 +1,24 @@
+main {
+    .pull {
+        /*border: 10px solid black;*/
+        display: inline-block;
+
+        &.right {
+            float: right;
+            width:35%;
+            margin: 0 0 15px 20px;
+
+
+        }
+
+        &.left {
+            float: left;
+            margin-right: 1rem;
+
+        }
+    }
+    .soft-corners {
+        /* Adjust the pixel value to make the corners more or less round */
+        border-radius: 12px;
+    }
+}
